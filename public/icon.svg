@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#0F2B6B" />
+  <rect x="36" y="36" width="440" height="440" rx="88" fill="none" stroke="#E86A17" stroke-width="10" opacity="0.9" />
+  <g transform="translate(256 248)">
+    <!-- Open Book Left & Right Pages -->
+    <path d="M-120 -58 C-78 -72 -32 -66 0 -46 C32 -66 78 -72 120 -58 L120 68 C78 56 32 62 0 82 C-32 62 -78 56 -120 68 Z" fill="#FAF9F6" />
+    <path d="M0 -46 L0 82" stroke="#0F2B6B" stroke-width="8" stroke-linecap="round" />
+    <!-- Subtle Page Lines -->
+    <path d="M-92 -24 L-28 -18 M-92 6 L-28 12 M-92 36 L-28 42" stroke="#0F2B6B" stroke-width="7" stroke-linecap="round" opacity="0.35" />
+    <path d="M28 -18 L92 -24 M28 12 L92 6 M28 42 L92 36" stroke="#138808" stroke-width="7" stroke-linecap="round" opacity="0.65" />
+    <!-- Star Crest -->
+    <polygon points="0,-134 14,-100 50,-97 22,-73 31,-38 0,-57 -31,-38 -22,-73 -50,-97 -14,-100" fill="#E86A17" />
+  </g>
+</svg>

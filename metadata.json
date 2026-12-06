@@ -1,0 +1,6 @@
+{
+  "name": "VidyaQuest",
+  "description": "Interactive school learning game for Classes 1 to 9 across all 28 Indian states and 8 union territories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
